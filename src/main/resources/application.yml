@@ -3,7 +3,7 @@
 project:
   name: spring-boot2-session-redis
   version: 1.0
-  base-pkg: com.example #// FIXME CHECK-package 확인 (공통 설정)
+  base-package: com.example #// FIXME CHECK-package 확인 (공통 설정)
   locale: ko_KR
   time-zone: Asia/Seoul
 #  locale: en_US
