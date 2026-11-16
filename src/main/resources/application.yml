@@ -30,7 +30,7 @@ spring:
     name: ${project.name}
   mvc:
     pathmatch:
-      use-suffix-pattern: true
+      #use-suffix-pattern: true # Deprecated
       # security나 filter에서 RequestMappingHandlerMapping 사용 하기 위한 설정 (spring-boot 2.6.x issue)
       matching-strategy: ANT_PATH_MATCHER
     servlet:
